@@ -1,0 +1,28 @@
+{
+	"name": "firefox-puppeteer-print",
+	"version": "1.0.3",
+	"description": "Prints URLs or paths to PDF using Puppeteer on Firefox",
+	"license": "ISC",
+	"author": "Daniel Tang",
+	"dependencies": {
+		"puppeteer-core": "^24.6.1",
+		"which": "^5.0.0"
+	},
+	"scripts": {
+		"start": "node index.mjs"
+	},
+	"bin": {
+		"firefox-puppeteer-print": "./index.mjs"
+	},
+	"keywords": [
+		"automation",
+		"cli",
+		"command",
+		"converter",
+		"firefox",
+		"pdf",
+		"puppeteer",
+		"testing"
+	],
+	"files": []
+}
